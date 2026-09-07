@@ -1,5 +1,107 @@
 /* Custom Components Go Here. */
 
+.map-caption {
+  align-items: center;
+  display: flex;
+  font-size: 0.7rem;
+  font-weight: 900;
+  gap: 0.55rem;
+  justify-content: center;
+  letter-spacing: 0.16em;
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+}
+
+.map-caption::before,
+.waypoint-row::before {
+  background: var(--color-primary);
+  border: 2px solid var(--color-shade);
+  content: '';
+  height: 0.5rem;
+  rotate: 45deg;
+  width: 0.5rem;
+}
+
+.waypoint-row::before {
+  display: inline-block;
+  margin-right: 0.7rem;
+  vertical-align: 0.15em;
+}
+
+.current-location {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.current-location .box {
+  margin-left: 0;
+}
+
+@media (min-width: 768px) {
+  .current-location {
+    margin-left: clamp(2rem, 4vw, 4rem);
+  }
+}
+
+/* Direction B trial: compact summit-poster details. */
+.summit-hero > div:first-child {
+  color: color-mix(in srgb, var(--color-secondary) 26%, var(--color-background));
+  letter-spacing: -0.042em;
+}
+
+.summit-hero > div:last-child {
+  color: color-mix(in srgb, var(--color-primary) 26%, var(--color-background));
+  letter-spacing: -0.060em;
+}
+
+.dark .summit-hero > div {
+  color: var(--color-background);
+}
+
+.summit-hero,
+.summit-hero > h1 {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.waypoint-row .box {
+  display: inline-block;
+  margin-top: 0.35rem;
+}
+
+.summit-stickers {
+  padding-top: 1.5rem;
+}
+
+.summit-stickers .boxes {
+  max-width: calc(100% - 0.5rem);
+  overflow-wrap: anywhere;
+}
+
+.summit-footer-title {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  margin-inline: auto;
+  max-width: 38rem;
+}
+
+.summit-footer-title::before,
+.summit-footer-title::after {
+  background: currentColor;
+  content: '';
+  flex: 1;
+  height: 3px;
+}
+
+@media (min-width: 768px) {
+  .summit-stickers {
+    padding-top: 2.5rem;
+  }
+}
+
 /* Markdown articles (the NOW page): real spacing instead of whitespace-pre-wrap. */
 .article p {
   margin-block: 1.25em;

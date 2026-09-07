@@ -11,6 +11,7 @@ export default function (config) {
     return dt.toFormat(`MMMM d'${suffix}', yyyy`);
   })
   config.addPassthroughCopy({ 'public': './' })
+  config.addPassthroughCopy({ 'src/_images': 'assets' })
   config.addPassthroughCopy("CNAME");
   config.setNunjucksEnvironmentOptions({
     throwOnUndefined: true,

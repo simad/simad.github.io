@@ -26,6 +26,19 @@
     -webkit-text-fill-color: transparent;
 }
 
+@utility text-shadow-* {
+    text-shadow: 3px 3px --value(--color-*);
+}
+
+@utility text-shadow-md-* {
+    text-shadow: 6px 6px --value(--color-*);
+}
+
+@utility text-shadow-lg-* {
+    text-shadow: 9px 9px --value(--color-*);
+}
+
+
 @theme {
     --color-primary: #FA5C5C;
     --color-secondary: #FD8A6B;

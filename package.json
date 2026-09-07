@@ -12,7 +12,8 @@
     "clean": "rm -rf dist",
     "dev": "NODE_ENV=development npm-run-all -p dev:*",
     "dev:11ty": "eleventy --quiet --serve",
-    "dev:vite": "vite"
+    "dev:vite": "vite",
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
