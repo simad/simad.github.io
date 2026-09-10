@@ -30,48 +30,51 @@
             ]
         }
     </script>
-    <title>Silvia Mandalà | Senior Software Engineer &amp; Trainee Applied Neuroscientist</title>
+    <title>Silvia Mandalà | Software Engineer</title>
 </head>
 
 <body class="">
-<div class="relative" id="dark-mode-toggle">
-    <svg id="auto-toggle" class="dark-mode-toggle opacity-100" viewBox="0 0 20 20" fill="currentColor">
+<button class="theme-toggle" id="dark-mode-toggle" type="button" aria-label="Theme follows system. Switch to dark theme.">
+    <svg id="auto-toggle" class="theme-toggle-icon opacity-100" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
         <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
 
         <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd" opacity="0.5" />
     </svg>
-    <svg id="sun-toggle" xmlns="http://www.w3.org/2000/svg" class="dark-mode-toggle opacity-0" viewBox="0 0 20 20" fill="currentColor">
+    <svg id="sun-toggle" xmlns="http://www.w3.org/2000/svg" class="theme-toggle-icon opacity-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
         <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd" />
     </svg>
-    <svg id="moon-toggle" xmlns="http://www.w3.org/2000/svg" class="dark-mode-toggle opacity-0" viewBox="0 0 20 20" fill="currentColor">
+    <svg id="moon-toggle" xmlns="http://www.w3.org/2000/svg" class="theme-toggle-icon opacity-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
         <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
     </svg>
-</div>
+</button>
 
     <header class="sr-only">
-        <h1>Silvia Mandalá | Senior Software Engineer & trainee Applied Neuroscientist</h1>
-        <h2>Senior Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.</h2>
+        <h1>Silvia Mandalà | Software Engineer</h1>
+        <h2>Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.</h2>
     </header>
-    <main>
-        <div class="container text-center pt-10 p-4 sm:p-8 lg:p-2">
+    <main class="lg:min-h-screen lg:flex lg:items-center">
+        <div class="container w-full text-center px-4 pb-4 pt-10 sm:px-8 sm:pb-8 lg:px-2 lg:pb-2">
             <div class="flex md:flex-row flex-col justify-center w-full">
-                <h1 class="uppercase font-black ont-black svg-outline transform">
-                    <div class="rotate-2 text-background text-shadow-primary md:text-shadow-primary-md lg:text-shadow-primary-lg text-notgiant md:text-lessgiant lg:text-giant">Silvia</div>
-                    <div class="-rotate-3 text-background -mt-8 md:-mt-12 lg:-mt-14 text-shadow-secondary md:text-shadow-secondary-md lg:text-shadow-secondary-lg text-5xl md:text-7xl lg:text-notgiant">Mandalá</div>
+                <h1 class="summit-hero uppercase font-black svg-outline transform">
+                    <div class="text-shadow-secondary lg:text-shadow-md-secondary text-6xl md:text-7xl lg:text-[5.75rem]">Hi, I'm</div>
+                    <div class="-rotate-3 lg:-mt-3 text-shadow-primary lg:text-shadow-lg-primary text-8xl sm:text-notgiant md:text-lessgiant lg:text-[11.5rem]">Silvia!</div>
                 </h1>
-                <p class="text-shade text-xl mt-6 md:text-2xl md:mt-0 leading-loose transform rotate-3 self-center"
+                <p class="current-location text-shade text-xl mt-6 md:text-2xl md:mt-0 leading-loose transform rotate-3 self-center"
                 >
+                    <span class="map-caption" aria-hidden="true">You are here</span>
                     <a class="box box-shadow-primary hover:box-shadow-secondary" href="/now">NOW</a></p>
             </div>
-            <p class="text-rad-shade mt-6 mb-6 text-2xl md:text-3xl leading-loose"
-            >Independent <strong>Coffee => Code Converter</strong>, currently at
-                <a class="box box-shadow-primary hover:box-shadow-secondary" target="_blank" href="https://caisgroup.com">CAIS</a></p
+            <p class="waypoint-row text-rad-shade mt-10 mb-6 md:mb-3 text-2xl md:text-3xl leading-loose"
+            >Independent <strong>Coffee => Code Converter</strong> at
+                <a class="box box-shadow-primary hover:box-shadow-secondary" target="_blank" rel="noopener noreferrer" href="https://duckduckgo.com/">
+                    <span>DuckDuckGo</span>
+                </a></p
             >
-            <p class="text-rad-shade mb-10 text-2xl md:text-3xl leading-loose"
-            >Trainee <strong>Neuroscientist</strong> at
-                <a class="box box-shadow-primary hover:box-shadow-secondary" target="_blank" href="https://www.kcl.ac.uk/">KCL</a></p
+            <p class="waypoint-row text-rad-shade mb-8 md:mb-10 text-2xl sm:text-2xl md:text-3xl leading-loose"
+            >Trainee <strong>Neuroscientist</strong> (brains! 🧟‍♀️) at
+                <a class="box box-shadow-primary hover:box-shadow-secondary" target="_blank" href="https://www.kcl.ac.uk/ioppn">KCL</a></p
             >
-            <div class="flex flex-wrap justify-around mb-2 container mx-auto">
+            <div class="summit-stickers flex flex-wrap justify-around mb-2 md:mb-12 mx-auto">
                 <p class="boxes transform rotate-1">♥ climbing & lifting heavy things</p>
                 <p class="boxes break-all transform -rotate-3">MUST.READ.ALL.THE.BOOKS!</p>
                 <p class="boxes transform rotate-1">My first words were the Italian equivalent of "Go figure!"</p>
@@ -81,8 +84,8 @@
                 <p class="boxes transform rotate-1">As a child, I really wanted to be a secret agent</p>
                 <p class="boxes transform -rotate-3">As an adult, I just want to be kind</p>
             </div>
-            <div>
-                <h2 class="text-shade text-3xl font-bold">Somewhere not here</h2>
+            <div class="mt-8">
+                <h2 class="summit-footer-title text-shade text-2xl md:text-3xl font-bold">Somewhere not here</h2>
                 <ul class="links mb-20 transform -rotate-1 text-2xl">
                     <li class="inline"
                     ><a class="hover:underline" rel="me" target="_blank" href="https://debugginghumans.com"
