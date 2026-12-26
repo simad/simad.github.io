@@ -1,113 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Senior Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.">
-    <meta property="og:title" content="Silvia Mandalà">
-    <meta property="og:description" content="Senior Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.">
-    
-  <link rel="stylesheet" href="/assets/_main.css">
-  <script src="/assets/_main.js" defer></script>
-  <link rel="icon" type="image/png" href="/assets/pizza-slice.png" sizes="16x16" />
-  <link rel="icon" type="image/png" href="/assets/pizza-slice.png" sizes="32x32" />
-  <link rel="icon" type="image/png" href="/assets/pizza-slice.png" sizes="96x96" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silvia Mandalà | Software Engineer</title>
+<meta name="description" content="Senior Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.">
+<meta property="og:title" content="Silvia Mandalà">
+<meta property="og:description" content="Senior Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://silvia.coffee/">
+<meta property="og:image" content="https://silvia.coffee/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hi, I'm Silvia! A dotted trail on a map joins a few things about Silvia.">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  // Before anything is drawn, so the wrong theme never flashes.
+  const night = matchMedia("(prefers-color-scheme: dark)"), saved = () => { try { return localStorage.getItem("theme"); } catch { return null; } };
+  const settle = () => document.documentElement.classList.toggle("dark", saved() ? saved() === "dark" : night.matches);
+  settle(); night.addEventListener("change", settle);
+</script>
 
 
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Silvia Mandalá",
-            "jobTitle": "Senior Software Engineer",
-            "alumniOf": "King's College London",
-            "url": "https://silvia.coffee",
-            "sameAs": [
-                "https://runslocally.substack.com/",
-                "https://debugginghumans.com",
-                "https://www.linkedin.com/in/silviamandala"
-            ]
-        }
-    </script>
-    <title>Silvia Mandalà | Software Engineer</title>
+<link rel="stylesheet" href="/assets/_main.css?1798296046177">
+<script type="module" src="/assets/_main.js?1798296046177"></script>
+
+<link rel="icon" type="image/png" href="/assets/cup.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/assets/cup.svg" sizes="any">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Silvia Mandalà","jobTitle":"Senior Software Engineer","affiliation":"King's College London","url":"https://silvia.coffee","sameAs":["https://runslocally.substack.com/","https://debugginghumans.com","https://www.linkedin.com/in/silviamandala"]}</script>
 </head>
-
-<body class="">
-<button class="theme-toggle" id="dark-mode-toggle" type="button" aria-label="Theme follows system. Switch to dark theme.">
-    <svg id="auto-toggle" class="theme-toggle-icon opacity-100" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
-
-        <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd" opacity="0.5" />
-    </svg>
-    <svg id="sun-toggle" xmlns="http://www.w3.org/2000/svg" class="theme-toggle-icon opacity-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-        <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd" />
-    </svg>
-    <svg id="moon-toggle" xmlns="http://www.w3.org/2000/svg" class="theme-toggle-icon opacity-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
-    </svg>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cup" viewBox="0 0 48 48"><path d="M34 20h3.5a5.5 5.5 0 0 1 0 11H33"/><path fill="var(--red)" d="M8 17h26v13a10 10 0 0 1-10 10h-6A10 10 0 0 1 8 30z"/><path d="M5 45h32"/><path class="steam" d="M16 11c-3-3 3-4 0-8M26 11c-3-3 3-4 0-8"/></symbol>
+</svg>
+<div class="spill" aria-hidden="true"></div>
+<button class="theme" type="button">
+  <svg class="coffee" viewBox="0 0 48 48" aria-hidden="true"><use href="#cup"/></svg>
+  <svg class="cappuccino" viewBox="0 0 48 48" aria-hidden="true"><path d="M37 23h2a5 5 0 0 1 0 10h-3.5"/><path fill="var(--red)" d="M5 20h33v7a13 13 0 0 1-13 13h-7A13 13 0 0 1 5 27z"/><path fill="#fff7ea" d="M5 20c-3-6 4-9 7-6 1-6 10-7 12-1 4-4 10-1 9 2 5-1 7 3 5 5-2 5-6 5-8 2-3 5-8 4-9 0-3 4-8 4-9 0-2 2-5 1-7-2z"/><path d="M6 45h31"/></svg>
+  <svg class="milk" viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff7ea" stroke="none" d="M13 27h22v17H13z"/><path d="M13 21l5-10h12l5 10v23H13zM13 27h22M18 11V5h12v6"/></svg>
 </button>
+<span class="order" aria-hidden="true"></span>
 
-    <header class="sr-only">
-        <h1>Silvia Mandalà | Software Engineer</h1>
-        <h2>Software Engineer, studying Applied Neuroscience at King's College London. Usually found in the wild eating food or under a heavy barbell.</h2>
-    </header>
-    <main class="lg:min-h-screen lg:flex lg:items-center">
-        <div class="container w-full text-center px-4 pb-4 pt-10 sm:px-8 sm:pb-8 lg:px-2 lg:pb-2">
-            <div class="flex md:flex-row flex-col justify-center w-full">
-                <h1 class="summit-hero uppercase font-black svg-outline transform">
-                    <div class="text-shadow-secondary lg:text-shadow-md-secondary text-6xl md:text-7xl lg:text-[5.75rem]">Hi, I'm</div>
-                    <div class="-rotate-3 lg:-mt-3 text-shadow-primary lg:text-shadow-lg-primary text-8xl sm:text-notgiant md:text-lessgiant lg:text-[11.5rem]">Silvia!</div>
-                </h1>
-                <p class="current-location text-shade text-xl mt-6 md:text-2xl md:mt-0 leading-loose transform rotate-3 self-center"
-                >
-                    <span class="map-caption" aria-hidden="true">You are here</span>
-                    <a class="box box-shadow-primary hover:box-shadow-secondary" href="/now">NOW</a></p>
-            </div>
-            <p class="waypoint-row text-rad-shade mt-10 mb-6 md:mb-3 text-2xl md:text-3xl leading-loose"
-            >Independent <strong>Coffee => Code Converter</strong> at
-                <a class="box box-shadow-primary hover:box-shadow-secondary" target="_blank" rel="noopener noreferrer" href="https://duckduckgo.com/">
-                    <span>DuckDuckGo</span>
-                </a></p
-            >
-            <p class="waypoint-row text-rad-shade mb-8 md:mb-10 text-2xl sm:text-2xl md:text-3xl leading-loose"
-            >Trainee <strong>Neuroscientist</strong> (brains! 🧟‍♀️) at
-                <a class="box box-shadow-primary hover:box-shadow-secondary" target="_blank" href="https://www.kcl.ac.uk/ioppn">KCL</a></p
-            >
-            <div class="summit-stickers flex flex-wrap justify-around mb-2 md:mb-12 mx-auto">
-                <p class="boxes transform rotate-1">♥ climbing & lifting heavy things</p>
-                <p class="boxes break-all transform -rotate-3">MUST.READ.ALL.THE.BOOKS!</p>
-                <p class="boxes transform rotate-1">My first words were the Italian equivalent of "Go figure!"</p>
-                <p class="boxes transform -rotate-2">I own too many musical instruments I can't actually play</p>
-                <p class="boxes transform rotate-1">I eat like a family of 5</p>
-                <p class="boxes transform -rotate-3">...sorry, not sorry</p>
-                <p class="boxes transform rotate-1">As a child, I really wanted to be a secret agent</p>
-                <p class="boxes transform -rotate-3">As an adult, I just want to be kind</p>
-            </div>
-            <div class="mt-8">
-                <h2 class="summit-footer-title text-shade text-2xl md:text-3xl font-bold">Somewhere not here</h2>
-                <ul class="links mb-20 transform -rotate-1 text-2xl">
-                    <li class="inline"
-                    ><a class="hover:underline" rel="me" target="_blank" href="https://debugginghumans.com"
-                        >Debugging Humans</a
-                        ></li>
-                    <li class="inline"
-                    ><a class="hover:underline" rel="me" target="_blank" href="https://runslocally.substack.com/"
-                        >Writing</a
-                        ></li>
-                    <li class="inline"
-                    ><a class="hover:underline" rel="me" target="_blank" href="https://www.linkedin.com/in/silviamandala"
-                        >LinkedIn</a
-                        ></li>
-                    <li class="inline"><a href="#"
-                                          class="contact-link hover:underline after:content-['E-mail']"
-                                          onclick="window.location.href='mailto:' + 'hi' + '@' + 'silvia.coffee'; return false;">
-                        </a></li>
-                </ul>
-            </div>
-        </div>
-    </main>
+<main>
+  <svg class="trail" aria-hidden="true"><mask id="walked" maskUnits="userSpaceOnUse" x="-500" y="-100" width="4000" height="9000"><path class="walk" pathLength="1"/></mask><path class="dots" mask="url(#walked)"/></svg>
+  <div class="top">
+    <h1 class="hero"><span class="hi">Hi, I'm</span> <span class="name">Silvia!</span></h1>
+    <p class="here"><span class="small">You are here</span><a class="box" href="/now/" data-way="under">NOW</a></p>
+  </div>
+  <ul class="stops">
+    <li><i class="pin" data-way></i><p>Independent <strong>Coffee =&gt; Code Converter</strong> at <a class="box" href="https://duckduckgo.com/">DuckDuckGo</a></p></li>
+    <li><i class="pin" data-way></i><p>Trainee <strong>Neuroscientist</strong> (brains! 🧟‍♀️) at <a class="box" href="https://www.kcl.ac.uk/ioppn">KCL</a></p></li>
+    <li><i class="pin" data-way></i><p>Chief <strong>Debugging Officer</strong> at <a class="box" href="https://debugginghumans.com">Debugging Humans</a></p></li>
+  </ul>
+  <div class="dig">
+    <svg class="x" viewBox="0 0 100 100" aria-hidden="true" data-way><path d="M16 18C38 38 62 60 85 84M83 15C62 40 40 62 17 86"/></svg>
+    <ul class="stickers">
+      <li><button class="sticker" type="button">♥ climbing, hiking &amp; lifting heavy things</button></li>
+      <li><button class="sticker" type="button">MUST.READ.ALL.THE.BOOKS!</button></li>
+      <li><button class="sticker" type="button">My first words were the Italian equivalent of "Go figure!"</button></li>
+      <li><button class="sticker" type="button">I own too many musical instruments I can't actually play</button></li>
+      <li><button class="sticker" type="button">I eat like a family of 5</button></li>
+      <li><button class="sticker" type="button">...sorry, not sorry</button></li>
+      <li><button class="sticker" type="button">As a child, I really wanted to be a secret agent</button></li>
+      <li><button class="sticker" type="button">As an adult, I just want to be kind</button></li>
+    </ul>
+    <div class="found" hidden>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flame" viewBox="0 0 200 300" preserveAspectRatio="none"><path fill="#ffd21c" d="M12 310C-4 240 6 192 38 160 62 130 84 80 90 12 92 60 98 98 120 126 132 104 138 82 140 52 164 96 178 132 187 172 200 222 196 262 186 310z"/><path stroke-width="7" d="M44 310C32 250 44 212 62 188 74 200 92 214 106 232 120 212 126 192 130 172 152 212 158 262 150 310"/></symbol>
+  <pattern id="knit" width="44" height="52" patternUnits="userSpaceOnUse"><path fill="none" stroke="#0c0a0b" stroke-width="4" stroke-linecap="round" d="M8 6q-3 8 0 16M22 14q-3 8 0 16M36 6q-3 8 0 16M12 34q-3 8 0 14M30 38q-3 7 0 12"/></pattern>
+</svg>
+<svg class="fine" viewBox="0 0 869 771" role="img" aria-label="Drawing: Silvia calmly holds a coffee while the laptop, and the whole room, is on fire. Silvia is thinking: this is fine.">
+  <path fill="#cbd86f" stroke="none" d="M0 0h869v771H0z"/>
+  <path fill="#7e6c5b" d="M-12-12h893v138c-24 24-62 22-88-6-34 32-96 34-130-2-40 34-112 34-146-6-36 36-104 38-140 2-34 32-92 32-124-4-30 36-90 38-120 6-34 38-100 40-145 18z"/><path d="M160 60c24 18 60 18 84-4M420 52c28 20 70 18 92-8M690 58c26 16 58 14 78-6"/>
+  <g class="flames"><use href="#flame" x="-46" y="372" width="210" height="420"/><use href="#flame" x="88" y="440" width="150" height="350"/><use href="#flame" x="494" y="480" width="150" height="310"/><use href="#flame" x="752" y="330" width="170" height="460"/></g>
+  <path fill="#d1772c" d="M205 588c-34 2-46 14-48 48-4 40-2 70 12 100l36 8z"/>
+  <path fill="#9d8d79" d="M246 552C206 562 196 590 197 640C190 690 190 735 200 780H482V690C480 640 474 600 458 568L380 590Z"/><path fill="url(#knit)" stroke="none" d="M246 552C206 562 196 590 197 640C190 690 190 735 200 780H482V690C480 640 474 600 458 568L380 590Z"/><path d="M264 630c14 30 0 60 10 90"/>
+  <path fill="#dcdcd6" stroke-width="8" d="M340 604l30 104 34-6-20-112z"/>
+  <path fill="#f1c59d" stroke-width="8" d="M314 512l4 30c14 22 24 44 30 68 10 18 24 14 30 0 6-22 4-40 12-66z"/>
+  <path fill="#f1c59d" d="M336 344C324 380 326 420 318 440 304 456 302 478 304 494 314 524 350 548 385 551 424 550 446 500 442 450 440 400 436 372 410 334 390 322 356 326 336 344z"/>
+  <path fill="#fff" stroke-width="5" d="M331.500 428a21.500 19 0 0 0 43 0 21.500 19 0 0 0-43 0zM398 425a20 19 0 0 0 40 0 20 19 0 0 0-40 0z"/><path fill="#dfb48e" stroke-width="5" d="M332 427c4-24 38-24 42-4-14-3-28-2-42 4zM399 421c6-20 34-20 39 0-13-3-26-3-39 0z"/><path stroke-width="5" d="M326 425l7 3M437 421l6 1"/>
+  <g fill="#0c0a0b" stroke="none"><circle cx="361" cy="431" r="5.500"/><circle cx="425" cy="429" r="5.500"/><path d="M327 408c12-16 32-18 45-13 6 3 3 11-3 9-15-4-28-3-42 4zM400 397c12-8 32-6 37 6-12-5-22-4-32 0-6 2-9-3-5-6z"/></g>
+  <path stroke-width="5" d="M394 415c-2 16 4 31 13 45 6 11-5 22-28 16M358 497c20 9 38 9 55 1"/><path stroke-width="3.500" d="M357 489c-6 4-6 8-5 13M379 512q11 5 21 0"/>
+  <path fill="#5f3a1d" d="M412 334C420 324 422 320 424 318 450 330 462 362 463 400 464 440 484 465 484 500 484 540 462 555 452 578 440 605 444 640 447 661 415 655 395 635 388 605 383 585 386 565 396 549 430 535 444 490 442 450 441 400 438 375 412 334z"/>
+  <path fill="#5f3a1d" d="M334 288C348 268 406 260 420 310 422 325 417 334 411 338 396 331 372 327 353 339 340 347 331 355 330 363 326 385 326 410 321 432 317 452 306 460 303 474 298 500 306 530 322 556 332 572 338 584 342 598 351 628 344 652 322 669L317 648 311 663C306 651 300 647 290 641 262 626 248 600 241 556L214 574C203 560 196 537 197 515 198 490 210 470 222 452 240 425 245 405 254 380 266 335 300 296 334 288z"/>
+  <path stroke-width="4.500" d="M322 302C286 332 264 390 253 436 240 470 218 496 226 540M345 293C306 320 286 380 276 428 264 470 238 500 247 550M301 372C302 404 286 440 270 470 254 502 260 536 270 564M362 293C332 304 310 328 297 350M314 404C308 444 288 470 282 502 276 542 302 582 311 636M299 500C296 540 322 580 327 640M266 582C272 604 284 620 298 634M370 300C392 304 402 318 399 329M388 288C410 296 414 316 408 331M346 340C356 318 378 314 391 329M334 330C340 312 356 304 372 306M426 344C446 370 452 410 460 440 470 470 474 490 468 512M430 326C446 338 454 358 456 380M446 392C449 430 464 470 460 500 454 540 420 560 412 602M450 492C448 530 424 552 404 582 400 606 410 626 426 645M446 556C428 584 426 616 439 645"/>
+  <path fill="#d1772c" d="M560 716c0-30 90-50 200-50s200 20 200 50v44c0 28-90 46-200 46s-200-18-200-46z"/><path d="M560 716c4 30 92 48 200 48 60 0 100-6 130-16"/>
+  <g class="flames"><use href="#flame" x="664" y="424" width="150" height="220"/></g><path fill="#c9ccd0" d="M658 596h158l16 124H642z"/><path stroke-width="6" d="M722 660q14-10 28 0"/><path stroke-width="6" d="M714 644v2M758 644v2"/>
+  <path fill="#9d8d79" d="M236 780C244 738 258 726 282 718C312 716 342 704 370 696L385 708L379 744L390 760L386 780Z"/><path fill="url(#knit)" stroke="none" d="M236 780C244 738 258 726 282 718C312 716 342 704 370 696L385 708L379 744L390 760L386 780Z"/>
+  <path fill="#efe6d2" d="M452 664l5 92c20 14 52 14 72 0l4-92z"/><path stroke-width="20" d="M452 688c-22-6-34 6-32 26"/><path stroke="#efe6d2" stroke-width="7" d="M454 688c-24-6-36 6-34 26"/><ellipse cx="492" cy="664" rx="40" ry="13" fill="#efe6d2"/><ellipse cx="492" cy="665" rx="29" ry="6" fill="#1d0f08" stroke="none"/>
+  <path fill="#ffc93a" stroke-width="6" d="M471 698c14-8 30-8 44 0l-21 44z"/><g fill="#e5432f" stroke="none"><circle cx="486" cy="706" r="5"/><circle cx="501" cy="709" r="5"/><circle cx="494" cy="722" r="4.500"/></g><path class="steam" stroke-width="6" d="M480 640c-12-14 12-20 0-38M504 640c-12-14 12-20 0-38"/>
+  <path fill="#f1b99a" d="M380 712c10-20 32-32 60-24 12 5 10 14 6 22 6 10 2 24-6 30-14 12-38 12-56 8z"/><path stroke-width="6" d="M412 694q15 4 32 0M428 716q9-6 17-7M430 732q8-3 13-7"/>
+  <path fill="#fff" d="M650 104c110 0 186 32 186 80s-76 82-186 82-190-32-190-82 80-80 190-80z"/><circle cx="534" cy="292" r="22" fill="#fff"/><circle cx="500" cy="340" r="12" fill="#fff" stroke-width="8"/>
+  <path transform="translate(650 187) scale(.86) translate(-677 -181)" stroke-width="10.500" d="M560 126l32-2M577 125l-1 42M608 124l1 42M638 123v43M609 146l29-1M656 124l1 42M698 130c-8-9-25-6-24 5 1 12 25 8 25 21 0 13-22 14-28 3M728 124v42M768 130c-8-9-25-6-24 5 1 12 25 8 25 21 0 13-22 14-28 3M596 194l1 43M596 194l25-1M597 214l19-1M637 193l1 43M656 236l-1-43 29 43-1-44M702 193l1 43M702 193l24-1M703 214l18-1M703 236l25-1M746 235v1"/>
+</svg>
+<p class="credit">with apologies to <a href="https://gunshowcomic.com/648">KC Green</a></p>
+
+      <p tabindex="-1">ok then. You found the coffee.</p>
+      <button class="again" type="button">Put everything back</button>
+    </div>
+  </div>
+  <nav class="post" aria-labelledby="away">
+    <h2 id="away" data-way="over">Somewhere not here</h2>
+    <ul>
+      <li><a href="https://runslocally.substack.com/">Writing</a></li>
+      <li><a href="https://www.linkedin.com/in/silviamandala">LinkedIn</a></li>
+      <li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;hi&#64;silvia&#46;coffee">E-mail</a></li>
+    </ul>
+  </nav>
+  <p class="scale small">Scale: 1 coffee to 3 detours</p>
+</main>
 
 </body>
-
 </html>
