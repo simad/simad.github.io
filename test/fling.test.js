@@ -5,10 +5,6 @@ const flingModule = await import('../src/_scripts/fling.js').catch(() => ({}));
 const createFlingDropFrames = flingModule.createFlingDropFrames ?? (() => {
   assert.fail('createFlingDropFrames is not implemented');
 });
-const getFlingTrigger = flingModule.getFlingTrigger ?? (() => {
-  assert.fail('getFlingTrigger is not implemented');
-});
-
 test('stickers fling outward and down without flipping direction', () => {
   const leftFrames = createFlingDropFrames(
     { left: 100, top: 300, width: 200 },
@@ -25,10 +21,4 @@ test('stickers fling outward and down without flipping direction', () => {
   assert.equal(rightFrames.at(-1).translate, '140px 524px');
   assert.equal(rightFrames.at(-1).rotate, '36deg');
   assert.equal(rightFrames.at(-1).opacity, 0);
-});
-
-test('touch uses tap activation even when the device also supports hover', () => {
-  assert.equal(getFlingTrigger('touch', true), 'tap');
-  assert.equal(getFlingTrigger('mouse', true), 'hover');
-  assert.equal(getFlingTrigger('mouse', false), null);
 });

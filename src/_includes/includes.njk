@@ -1,14 +1,11 @@
 {% if env.devMode %}
-  <script type="module" src="http://localhost:5173/@vite/client"></script>
-  <script type="module" src="http://localhost:5173/src/_scripts/_main.js"></script>
-  <link rel="stylesheet" href="http://localhost:5173/src/_styles/_main.css">
-  <link rel="icon" type="image/png" href="http://localhost:5173/src/_images/pizza-slice.png" sizes="16x16" />
-  <link rel="icon" type="image/png" href="http://localhost:5173/src/_images/pizza-slice.png" sizes="32x32" />
-  <link rel="icon" type="image/png" href="http://localhost:5173/src/_images/pizza-slice.png" sizes="96x96" />
+<script type="module" src="http://localhost:5173/@vite/client"></script>
+<script type="module" src="http://localhost:5173/src/_scripts/_main.js"></script>
+<link rel="stylesheet" href="http://localhost:5173/src/_styles/_main.css">
 {% else %}
-  <link rel="stylesheet" href="/assets/_main.css">
-  <script src="/assets/_main.js" defer></script>
-  <link rel="icon" type="image/png" href="/assets/pizza-slice.png" sizes="16x16" />
-  <link rel="icon" type="image/png" href="/assets/pizza-slice.png" sizes="32x32" />
-  <link rel="icon" type="image/png" href="/assets/pizza-slice.png" sizes="96x96" />
+{# The number changes with every build, so nobody gets a new page with an old style sheet. #}
+<link rel="stylesheet" href="/assets/_main.css?{{ env.build }}">
+<script type="module" src="/assets/_main.js?{{ env.build }}"></script>
 {% endif %}
+<link rel="icon" type="image/png" href="/assets/cup.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/assets/cup.svg" sizes="any">

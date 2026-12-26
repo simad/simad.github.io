@@ -1,9 +1,17 @@
-const toggleLabels = {
-  auto: 'Theme follows system. Switch to dark theme.',
-  dark: 'Dark theme active. Switch to light theme.',
-  light: 'Light theme active. Follow system theme.',
+export const drinks = {
+  auto: ['cappuccino', 'Cappuccino', 'same as your system'],
+  dark: ['coffee', 'Espresso', 'dark'],
+  light: ['milk', 'Latte', 'light'],
 };
 
-export function themeToggleLabel(theme) {
-  return toggleLabels[theme];
+// From "auto", the first click always goes to the opposite of the system, so something happens.
+export function next(now, systemIsDark) {
+  const [other, same] = systemIsDark ? ['light', 'dark'] : ['dark', 'light'];
+  return { auto: other, [other]: same, [same]: 'auto' }[now];
+}
+
+export function label(now, systemIsDark) {
+  const [, name, what] = drinks[now];
+  const [, nextName, nextWhat] = drinks[next(now, systemIsDark)];
+  return `Theme: ${name}, ${what}. Change to ${nextName}, ${nextWhat}.`;
 }

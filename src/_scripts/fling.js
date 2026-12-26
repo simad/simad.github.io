@@ -1,9 +1,3 @@
-export function getFlingTrigger(pointerType, hoverCapable) {
-  if (pointerType === 'touch') return 'tap';
-  if (pointerType === 'mouse' && hoverCapable) return 'hover';
-  return null;
-}
-
 export function createFlingDropFrames(rect, viewport) {
   const drop = Math.round(viewport.height - rect.top + 24);
   const direction = rect.left + rect.width / 2 < viewport.width / 2 ? -1 : 1;

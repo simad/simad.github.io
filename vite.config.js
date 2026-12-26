@@ -1,8 +1,5 @@
-import tailwindcss from '@tailwindcss/vite';
-
 /** @type {import('vite').UserConfig} */
 export default {
-  plugins: [tailwindcss()],
   base: '',
   publicDir: false,
   build: {
@@ -12,8 +9,6 @@ export default {
       input: [
         './src/_scripts/_main.js',
         './src/_styles/_main.css',
-        './src/_images/pizza-slice.png',
-        './src/_images/ddg.png',
       ],
       output: {
         entryFileNames: `[name].js`,

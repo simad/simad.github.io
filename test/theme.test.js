@@ -1,22 +1,18 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { label, next } from '../src/_scripts/theme.js';
 
-const themeModule = await import('../src/_scripts/theme.js').catch(() => ({}));
-const themeToggleLabel = themeModule.themeToggleLabel ?? (() => {
-  assert.fail('themeToggleLabel is not implemented');
+test('three clicks go through every theme, starting with one that looks different', () => {
+  for (const systemIsDark of [true, false]) {
+    const first = next('auto', systemIsDark);
+    const second = next(first, systemIsDark);
+    assert.equal(first, systemIsDark ? 'light' : 'dark');
+    assert.deepEqual([first, second].sort(), ['dark', 'light']);
+    assert.equal(next(second, systemIsDark), 'auto');
+  }
 });
 
-test('theme toggle label describes its state and next action', () => {
-  assert.equal(
-    themeToggleLabel('auto'),
-    'Theme follows system. Switch to dark theme.',
-  );
-  assert.equal(
-    themeToggleLabel('dark'),
-    'Dark theme active. Switch to light theme.',
-  );
-  assert.equal(
-    themeToggleLabel('light'),
-    'Light theme active. Follow system theme.',
-  );
+test('theme label describes its state and next action', () => {
+  assert.equal(label('auto', false), 'Theme: Cappuccino, same as your system. Change to Espresso, dark.');
+  assert.equal(label('light', false), 'Theme: Latte, light. Change to Cappuccino, same as your system.');
 });

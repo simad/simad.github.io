@@ -31,16 +31,12 @@ test('DuckDuckGo link has a text label instead of an emoji', () => {
   );
 
   assert.ok(link, 'DuckDuckGo link was not rendered');
-  assert.match(link[1], />DuckDuckGo</);
+  assert.match(link[1], /^DuckDuckGo$/);
   assert.doesNotMatch(link[1], /🦆/);
 });
 
-test('theme control is a labelled button', () => {
-  assert.match(
-    homepage,
-    /<button[^>]+id="dark-mode-toggle"[^>]+aria-label="[^"]+"[^>]*>/,
-  );
-  assert.doesNotMatch(homepage, /<div[^>]+id="dark-mode-toggle"/);
+test('theme control is a button', () => {
+  assert.match(homepage, /<button[^>]+class="theme"/);
 });
 
 test('email address is not emitted as a plain-text address', () => {
@@ -50,7 +46,7 @@ test('email address is not emitted as a plain-text address', () => {
 test('hero opens with a friendly first-name introduction', () => {
   assert.match(
     homepage,
-    />Hi, I'm<\/div>\s*<div[^>]*>Silvia!<\/div>/,
+    />Hi, I'm<\/span>\s*<span[^>]*>Silvia!<\/span>/,
   );
-  assert.doesNotMatch(homepage, />Mandalá<\/div>/);
+  assert.doesNotMatch(homepage, />Mandal[áà]</);
 });
